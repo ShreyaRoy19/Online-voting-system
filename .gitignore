@@ -1,0 +1,19 @@
+# XAMPP / local files
+xampp/
+htdocs/
+
+# Environment / secret files
+.env
+
+# Database backups
+*.sql
+*.sql.zip
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+config.php
