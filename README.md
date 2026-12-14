@@ -53,4 +53,4 @@ Database credentials are kept in `config.php` and excluded from Git using `.giti
 
 ## 👨‍💻 Author
 
-TIYAS MAITY
+Shreya Roy
